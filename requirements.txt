@@ -1,0 +1,13 @@
+torch==2.10.0
+torch-geometric==2.7.0
+mediapipe==0.10.32
+
+opencv-python
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
+tqdm
+wget
+kaggle
