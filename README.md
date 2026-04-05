@@ -109,7 +109,7 @@ computer_vision_project/
 │       ├── dataset_download.py    # Kaggle dataset download script
 │       └── landmark_model.py      # MediaPipe task model handling
 │
-├── weights/                       # Pretrained models & MediaPipe task models
+├── weights/                       # Pretrained models & MediaPipe task models(not uploaded)
 │   ├── emotion_gcn_model.pth
 │   ├── hand_gesture_model.pth
 │   ├── face_landmarker.task
@@ -190,7 +190,7 @@ Make sure:
 ## Option 2 - Manually download the dataset from Kaggle or another public source.
 - After downloading, Extract the dataset and place it inside data.
 
-**Note: Full implementation of project pipeline from data download to evaluation and visualization is shown in the notebooks.**
+
 
 # Performance Considerations
 
@@ -207,11 +207,20 @@ Make sure:
 - Fine tune on webcam datasets
 - Deploy as web application
 
-# Demo
-A recorded demonstration of the systems is provided inside demo folder.
-```  
-┣ demo
-  ┣ face_demo.mp4  
-  ┣ hand_gesture.mp4
-  ┗ integrated.mp4
-  ```
+## 🎥 Demo
+
+A recorded demonstration of the system functionalities:
+
+- Hand Gesture Recognition: [View Demo](https://drive.google.com/file/d/1Hjbce3CY3ubegjlWDY60J-O9Fa5Vy0wA/preview)
+- Face Emotion Recognition: [View Demo](https://drive.google.com/file/d/1bBYPMHlu-3YLehGb9MS0g39KBspzGnB5/preview)
+- Multimodal System: [View Demo](https://drive.google.com/file/d/1tJdIH-h3oPx7r9wL-_67zk1ctv_zsfEe/preview))
+
+**Note: Full implementation of project pipeline from data download to evaluation and visualization is shown in the notebooks.**  
+## Pretrained Models
+
+Due to file size limitations, pretrained model weights are not included in this repository.
+
+You can download them here:
+[Download models](https://drive.google.com/drive/folders/1lULLSJGfLq1lm9pTalN15bXDk4zGl2Z4?preview)
+
+After downloading, place them in the `weights/` folder.
