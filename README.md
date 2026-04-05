@@ -57,7 +57,7 @@ computer_vision_project/
 │   ├── external_test_images/      # Custom images for external emotion testing
 │   └── hand_gesture_problem/      # Images demonstrating gesture edge cases
 │
-├── demo/                          # Demo videos for project evaluation
+├── demo/                          # Demo videos for project evaluation(linked below)
 │   ├── face_demo.mp4              # Face emotion recognition demo
 │   ├── hand_gesture.mp4           # Hand gesture recognition demo
 │   └── integrated.mp4             # Combined multimodal demo
@@ -213,7 +213,7 @@ A recorded demonstration of the system functionalities:
 
 - Hand Gesture Recognition: [View Demo](https://drive.google.com/file/d/1Hjbce3CY3ubegjlWDY60J-O9Fa5Vy0wA/preview)
 - Face Emotion Recognition: [View Demo](https://drive.google.com/file/d/1bBYPMHlu-3YLehGb9MS0g39KBspzGnB5/preview)
-- Multimodal System: [View Demo](https://drive.google.com/file/d/1tJdIH-h3oPx7r9wL-_67zk1ctv_zsfEe/preview))
+- Multimodal System: [View Demo](https://drive.google.com/file/d/1tJdIH-h3oPx7r9wL-_67zk1ctv_zsfEe/preview)
 
 **Note: Full implementation of project pipeline from data download to evaluation and visualization is shown in the notebooks.**  
 ## Pretrained Models
@@ -221,6 +221,6 @@ A recorded demonstration of the system functionalities:
 Due to file size limitations, pretrained model weights are not included in this repository.
 
 You can download them here:
-[Download models](https://drive.google.com/drive/folders/1lULLSJGfLq1lm9pTalN15bXDk4zGl2Z4?preview)
+[Download models here](https://drive.google.com/drive/folders/1lULLSJGfLq1lm9pTalN15bXDk4zGl2Z4?preview)
 
 After downloading, place them in the `weights/` folder.
